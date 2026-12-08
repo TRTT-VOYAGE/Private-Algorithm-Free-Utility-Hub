@@ -1,0 +1,11 @@
+{
+  "name": "TRTT Utility Hub",
+  "short_name": "TRTT Tools",
+  "description": "Free, private, offline-capable everyday utilities for Bangladesh.",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#11152d",
+  "theme_color": "#11152d"
+}
