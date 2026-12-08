@@ -1,0 +1,8 @@
+{
+  "name": "trtt-private-algorithm-free-utility-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first utilities for Bangladesh",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" }
+}
