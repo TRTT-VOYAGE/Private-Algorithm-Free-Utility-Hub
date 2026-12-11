@@ -148,3 +148,9 @@ Abu Taher — Founder / Owner
 TRTT VOYAGE · Diamond King / Ashes Fall King
 
 **Truth first. Proof before claims. No cheating.**
+
+---
+
+## Copyright — 2027
+
+© 2027 TRTT VOYAGE. All rights reserved for original TRTT Voyage materials in this repository. Third-party materials remain subject to their respective copyrights, licences, and attribution requirements.
